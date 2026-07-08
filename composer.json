@@ -1,0 +1,34 @@
+{
+  "name": "sentix/laravel-remotecommand",
+  "description": "A remote command execution system for Laravel (secure API based command runner)",
+  "type": "library",
+  "license": "MIT",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "X-DEV"
+    }
+  ],
+  "require": {
+    "php": ">=8.0",
+    "illuminate/support": "^10.0|^11.0|^12.0|^13.0|^14.0",
+    "spatie/db-dumper": "^4.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Sentix\\RemoteCommand\\": "src/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Sentix\\RemoteCommand\\CommandServiceProvider"
+      ],
+      "aliases": {
+        "RemoteCommand": "Sentix\\RemoteCommand\\Facades\\RemoteCommand"
+      }
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}

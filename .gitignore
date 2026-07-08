@@ -1,0 +1,28 @@
+/.idea
+/vendor
+/node_modules
+/public/storage
+/storage/*.key
+/.env
+/.env.*
+/Homestead.json
+/Homestead.yaml
+/npm-debug.log
+/yarn-error.log
+/composer.phar
+/composer.lock
+/phpunit.result.cache
+/build/
+/vendor/
+.phpunit.cache
+/.vscode
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+/storage/logs/*.log
+
+# Ignore backups and generated SQL dumps
+/public/backups/
